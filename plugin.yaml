@@ -1,6 +1,6 @@
 name: hermes-live-preview
-version: 1.1.0
+version: "1.1.1"
+requires_hermes: ">=1.1.0"
 description: "Preview local HTML, images, code and chat artifacts in Hermes Desktop. Optional loopback viewer."
 provides_commands:
   - livepreview
-

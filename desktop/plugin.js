@@ -10332,7 +10332,10 @@ function Layer({ item, position, active, source: source2, split, visible, Frame,
   });
   const style = {
     position: "absolute",
-    inset: 0,
+    top: 0,
+    right: 0,
+    bottom: 0,
+    left: 0,
     zIndex: visible ? 2 : 0,
     opacity: visible ? 1 : 0,
     pointerEvents: visible ? "auto" : "none",
@@ -10704,7 +10707,7 @@ function Settings({ s }) {
   )), s.local && s.sid && s.profile === "default" && /* @__PURE__ */ React2.createElement(React2.Fragment, null, /* @__PURE__ */ React2.createElement("label", null, /* @__PURE__ */ React2.createElement("input", { type: "checkbox", checked: s.workModes, onChange: () => setModes(!s.workModes) }), t("\uC774 \uB300\uD654\uC5D0\uC11C Persistent \xB7 Ultra \uC5F0\uACB0", "Connect Persistent / Ultra in this chat")), /* @__PURE__ */ React2.createElement("div", { className: "notice" }, t(
     "Work Modes \uC0AC\uC6A9 \uC2DC \uC791\uC5C5 \uC0C1\uD0DC\uC640 \uD3F4\uB354 \uACBD\uB85C\uB97C \uD655\uC778\uD574\uC694. \uD30C\uC77C\uC740 \uC5F0\uACB0\uC744 \uD5C8\uC6A9\uD55C \uD3F4\uB354\uC5D0\uC11C\uB9CC \uC77D\uC5B4\uC694.",
     "If Work Modes is installed, read job status and project path. Project files still require folder access."
-  ))), /* @__PURE__ */ React2.createElement("div", { className: "row" }, /* @__PURE__ */ React2.createElement(Btn, { className: "rim", onClick: () => ctl.resetSource(s) }, t("\uC790\uB3D9 \uC120\uD0DD", "Auto select")), !s.sample && /* @__PURE__ */ React2.createElement(Btn, { onClick: () => ctl.example(s) }, t("\uC608\uC81C \uBCF4\uAE30", "Try demo")), s.folderId && /* @__PURE__ */ React2.createElement(Btn, { onClick: () => ctl.resetSource(s, { folderId: "" }) }, t("\uB300\uD654\uC5D0\uC11C \uC5F0\uACB0 \uD574\uC81C", "Unlink from chat"))), /* @__PURE__ */ React2.createElement("div", { className: "notice" }, "1.1.0 \xB7", " ", s.backend ? t("\uB85C\uCEEC \uAE30\uB2A5 \uC5F0\uACB0\uB428", "Companion connected") : t(
+  ))), /* @__PURE__ */ React2.createElement("div", { className: "row" }, /* @__PURE__ */ React2.createElement(Btn, { className: "rim", onClick: () => ctl.resetSource(s) }, t("\uC790\uB3D9 \uC120\uD0DD", "Auto select")), !s.sample && /* @__PURE__ */ React2.createElement(Btn, { onClick: () => ctl.example(s) }, t("\uC608\uC81C \uBCF4\uAE30", "Try demo")), s.folderId && /* @__PURE__ */ React2.createElement(Btn, { onClick: () => ctl.resetSource(s, { folderId: "" }) }, t("\uB300\uD654\uC5D0\uC11C \uC5F0\uACB0 \uD574\uC81C", "Unlink from chat"))), /* @__PURE__ */ React2.createElement("div", { className: "notice" }, "1.1.1 \xB7", " ", s.backend ? t("\uB85C\uCEEC \uAE30\uB2A5 \uC5F0\uACB0\uB428", "Companion connected") : t(
     "\uAE30\uBCF8 \uD504\uB9AC\uBDF0 \xB7 \uBCC4\uB3C4 \uCC3D\uC740 \uB85C\uCEEC \uB300\uD654\uC640 \uC5D0\uC774\uC804\uD2B8 \uD50C\uB7EC\uADF8\uC778\uC774 \uD544\uC694\uD574\uC694.",
     "Standard mode \xB7 Browser view requires a local chat and the agent plugin."
   )));

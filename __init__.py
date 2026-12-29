@@ -88,7 +88,7 @@ def poll(ctx, params):
     with _LOCK:
         token, stamp = _SIGNALS.get(sid, ("", 0))
     work = _workmode(sid) if params.get("workModes") is True else None
-    return dict(version="1.1.0", show=token if time.monotonic() - stamp < 10 else "", job=work)
+    return dict(version="1.1.1", show=token if time.monotonic() - stamp < 10 else "", job=work)
 
 
 @plugin.rpc("library")
