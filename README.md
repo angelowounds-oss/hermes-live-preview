@@ -1,28 +1,49 @@
 # Live Preview for Hermes Desktop
 
-**헤르메스에서 저장한 작업물을 바로 확인하세요.** / A local side panel for HTML, images, text, and chat artifacts. English and Korean are included.
+**[헤르메스에 설치 · Install in Hermes →](https://angelowounds-oss.github.io/hermes-live-preview/)**　 ·　 [Windows ZIP](https://github.com/angelowounds-oss/hermes-live-preview/releases/download/v1.1.0/Hermes-Live-Preview-1.1.0.zip)　 ·　 [설치 안내 · Setup guide](https://angelowounds-oss.github.io/hermes-live-preview/guide.html)
 
-## 빠른 시작
+Preview local HTML, images, code and chat artifacts alongside your conversation. Compare your last two working versions and keep the last good view when a new page fails to start. Available in Korean and English.
 
-1. Windows 배포 ZIP을 모두 풀고 **Install.cmd**를 실행하세요. 설치 위치에 같은 이름의 파일이 있으면 덮어쓰지 않아요. 수동으로 설치하려면 `hermes-live-preview` 폴더를 로컬 Hermes 홈의 `plugins` 안에 넣으세요. 최종 경로는 `plugins/hermes-live-preview/plugin.yaml`이에요.
-2. 헤르메스 데스크톱의 **Plugins → Rescan**에서 **Live Preview**를 켜세요. 화면과 에이전트에 스위치가 따로 보이면 둘 다 켜세요. 목록이 갱신되지 않으면 작업을 마친 뒤 앱을 완전히 종료하고 다시 여세요.
-3. 채팅 입력창의 모니터 아이콘이나 하단 **실시간 프리뷰**를 누르세요. `/livepreview`도 로컬 대화에서 쓸 수 있어요. 예제로 먼저 체험하거나 **프로젝트 폴더 연결**에서 작업 폴더를 선택하세요.
-4. 다른 앱에서 파일을 편집해 저장해 보세요. 같은 파일의 두 번째 정상 화면부터 이전 화면과 비교할 수 있어요. 프로젝트가 여러 개라면 대화별로 연결하세요. 필요한 경우 **파일 열기**로 하위 폴더의 파일을 고를 수 있어요.
+파일을 저장하면 헤르메스 오른쪽에 결과가 나타나요. 두 버전을 나란히 비교하고 작업을 이어가며 수정 요청을 보낼 수 있어요.
 
-**대화별 작업 모드**가 설치된 Windows 사용자는 프리뷰 설정에서 Persistent · Ultra 연결을 직접 켤 수 있어요. 이 기능은 별도 플러그인이 만든 로컬 진행 기록을 이용해요. 작업 모드가 없어도 기본 프리뷰는 동작해요.
+<p align="center">
+  <img src="https://angelowounds-oss.github.io/hermes-live-preview/demo.png" alt="Live preview of an interactive landscape" width="320">
+  <img src="https://angelowounds-oss.github.io/hermes-live-preview/compare.png" alt="Comparison of two versions" width="320">
+</p>
 
-**제거**하려면 폴더 권한을 먼저 해제하고 플러그인을 끈 다음 배포 ZIP의 **Remove.cmd**를 실행하세요. 같은 버전의 패키지를 Hermes 홈 안의 백업 폴더로 옮겨요. 설치 파일을 수정했다면 수동으로 백업한 뒤 플러그인 경로 밖으로 옮기세요. Plugins에서 다시 검색하세요. 설정과 프로젝트 파일은 건드리지 않아요.
+## 설치하기
+
+1. Hermes Desktop을 설치한 PC에서 **[설치 페이지](https://angelowounds-oss.github.io/hermes-live-preview/?lang=ko)**를 열고 **헤르메스에 설치**를 누르세요.
+2. 브라우저에서 헤르메스 열기를 허용하고 앱에서 저장소 이름을 확인하세요. Agent와 Desktop을 모두 선택해 설치하고 플러그인을 켜세요.
+3. 로컬 대화에서 입력창 옆 모니터 아이콘을 누르거나 `/livepreview`를 입력하세요. **예제로 먼저 체험하기**를 누르면 폴더 접근 권한 없이 시작할 수 있어요.
+4. 본인 작업물은 **프로젝트 폴더 연결**에서 전용 폴더를 선택하세요. 같은 파일을 다시 저장하면 이전 버전과 비교할 수 있어요.
+
+설치 버튼이 열리지 않으면 **Plugins → Install from Git**에 아래 주소를 붙여 넣으세요. 다른 방법으로 이미 같은 이름의 플러그인을 사용하고 있다면 먼저 기존 버전을 확인하세요.
+
+```text
+https://github.com/angelowounds-oss/hermes-live-preview
+```
 
 ## Install
 
-Use a local Hermes Desktop build with the plugin SDK, folder grants and SandboxedFrame. Full functionality also needs the bundled Hermes Python SDK and plugin-rpc-v1. No separate Node.js, npm, Python package, model or API key is required.
+1. On a computer with a recent Hermes Desktop, visit the **[install page](https://angelowounds-oss.github.io/hermes-live-preview/?lang=en)** and select **Install in Hermes**.
+2. Allow the browser to open Hermes. Review the repository in the confirmation dialog, select both Agent and Desktop if prompted, and enable the plugin.
+3. Use the monitor icon beside the chat input or type `/livepreview` in a local session. Choose **Try the built-in demo** or **Link project folder**.
 
-- **Windows** — extract the whole release ZIP and double-click Install.cmd. It uses the built-in Windows PowerShell and requires no admin rights. If scripts are unavailable, use the manual method without changing system settings.
-- **Manual** — copy the single hermes-live-preview directory into the active local Hermes home under plugins. Usually this is `~/.hermes/plugins/hermes-live-preview/`. On Windows the home can also be under `%LOCALAPPDATA%\hermes`. Respect a custom HERMES_HOME. Only install once. The packaged Desktop half is reconciled by Hermes. Do not copy it into desktop-plugins by hand.
-- **From Git** — once a repository is published with this package at its root, install that repository through Plugins → Install from Git, then enable it.
-- In Hermes Desktop open **Plugins → Rescan**, locate **Live Preview**, and enable it for the local agent and Desktop where separate toggles appear. If needed, restart the app when idle.
-- Use the monitor icon, status bar, or `/livepreview`. Try the built-in demo without granting a folder. Then link a dedicated project folder in the appropriate chat. For a quick test link the release's **Demo** folder, edit theme.css or index.html, and save. Use the arrows to change the scene.
-- Disable the plugin and revoke any folder grants before uninstalling. The supplied Remove.cmd moves the matching package to a backup beside the plugins directory. For a manual installation move the package out of plugins, then rescan. For Git installs use the Hermes uninstall action.
+If the link does not open, use **Plugins → Install from Git** with the repository address above. The plugin uses Hermes folder grants and SandboxedFrame. The optional browser view and slash command require the Python SDK and plugin RPC support included in recent versions of Hermes. No separate Node.js or model installation is required.
+
+## Windows ZIP
+
+**[Windows setup package · v1.1.0](https://github.com/angelowounds-oss/hermes-live-preview/releases/download/v1.1.0/Hermes-Live-Preview-1.1.0.zip)**
+
+배포 ZIP을 모두 풀고 `START.html`을 확인하세요. `Install.cmd` 실행 후 Plugins에서 다시 검색하고 플러그인을 켜세요. 설치 도우미와 예제는 위 ZIP에 포함돼 있어요.
+
+Extract the entire release ZIP, read `START.html`, run `Install.cmd`, then rescan Plugins and enable Live Preview. The release ZIP includes the helpers and an editable **Demo** project. GitHub's **Code → Download ZIP** contains only the Git plugin tree.
+
+## Remove
+
+- **Git** — revoke folder grants and use the plugin removal action in Hermes. Git으로 설치했다면 폴더 권한을 해제하고 헤르메스에서 플러그인을 제거하세요.
+- **Windows setup package** — revoke folder grants, disable the plugin, run `Remove.cmd` from the same release, and rescan. The helper moves the matching package to a backup. ZIP으로 설치했다면 폴더 권한을 해제하고 플러그인을 끈 뒤 같은 배포판의 `Remove.cmd`를 실행하세요.
 
 ## How it works
 
