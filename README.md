@@ -63,5 +63,5 @@ Extract the entire release ZIP, read `START.html`, run `Install.cmd`, then resca
 - The Browser button requests a temporary loopback-only viewer at 127.0.0.1 on a random port. The standalone page receives a session-specific random key in a URL fragment and requests the selected snapshot only. The service accepts no file paths. It stops on close or after inactivity. No public sharing link is created. Do not share the browser address.
 - Remove access in the Hermes plugin's Folder access controls. Unlinking in this view only forgets the chat association. Files and settings belonging to existing local builds are never overwritten by the installer.
 
-Third-party code and notices are listed in THIRD_PARTY.txt. This is an independent community plugin. It has not been submitted to or approved by a catalog.
+Third-party code and notices are listed in THIRD_PARTY.txt. This is an independent community plugin. Track the [community catalog submission](https://github.com/NousResearch/hermes-agent/pull/178743) for the review status.
 
