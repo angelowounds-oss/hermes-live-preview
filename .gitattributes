@@ -1,0 +1,7 @@
+# Preserve release bytes when Hermes installs the package on Windows.
+*.js text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.py -text
+*.yaml -text
+.gitattributes text eol=lf
