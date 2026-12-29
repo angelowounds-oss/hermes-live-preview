@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Live Preview · Hermes Desktop 플러그인 설치</title>
+<meta name="description" content="헤르메스에서 HTML, 이미지, 코드를 저장할 때마다 확인하세요. Install Live Preview for Hermes Desktop and compare your last two working versions.">
+<meta property="og:title" content="Live Preview for Hermes Desktop">
+<meta property="og:description" content="저장하면 바로 보이는 작업물 · Preview and compare local files as you work.">
+<meta property="og:image" content="https://angelowounds-oss.github.io/hermes-live-preview/demo.png">
+<meta property="og:url" content="https://angelowounds-oss.github.io/hermes-live-preview/">
+<link rel="canonical" href="https://angelowounds-oss.github.io/hermes-live-preview/">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="page.js" defer></script>
+</head>
+<body><div class="shell">
+<nav>
+<a class="brand" href="./"><img src="icon.svg" alt="" width="36" height="36">Live Preview</a>
+<div class="links">
+<a class="git" href="https://github.com/angelowounds-oss/hermes-live-preview">GitHub <span aria-hidden="true">↗</span></a>
+<a id="lang" href="?lang=en" hreflang="en">English</a></div>
+</nav>
+<main>
+<section class="intro">
+<div class="eyebrow"><span class="point"></span> HERMES DESKTOP <span class="version">v1.1.0</span></div>
+<h1>Live Preview</h1>
+<p class="lead"><span lang="ko">저장한 작업물을 채팅 옆에서 바로 확인하세요. HTML, 이미지, 코드가 바뀌면 화면이 갱신되고, 이전 버전과 나란히 비교할 수 있어요.</span><span lang="en">See your work beside your chat. Preview local HTML, images and code as you save, then compare the last two working versions.</span></p>
+<div class="actions">
+<a class="install" id="install" href="hermes://plugin/install?repo=angelowounds-oss/hermes-live-preview&amp;enable=1"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span lang="ko">헤르메스에 설치</span><span lang="en">Install in Hermes</span></a>
+<a class="download" id="download" href="https://github.com/angelowounds-oss/hermes-live-preview/releases/download/v1.1.0/Hermes-Live-Preview-1.1.0.zip"><span lang="ko">Windows ZIP 받기</span><span lang="en">Windows ZIP</span><span aria-hidden="true">↓</span></a>
+</div>
+<p class="hint"><span lang="ko">Hermes Desktop이 설치된 PC에서 여세요. 앱에서 설치를 확인해야 해요.</span><span lang="en">Open on a computer with Hermes Desktop. Confirm the installation in the app.</span></p>
+<ol>
+<li><div lang="ko"><strong>앱에서 설치 확인</strong><p>설치 화면에서 Agent와 Desktop을 모두 선택하세요. 이미 설치한 경우 중복 설치할 필요가 없어요.</p></div><div lang="en"><strong>Confirm in the app</strong><p>Select both Agent and Desktop if prompted. If you already have the plugin, keep your existing copy.</p></div></li>
+<li><div lang="ko"><strong>프리뷰 열기</strong><p>채팅 입력창 옆 모니터 아이콘을 누르거나 <code>/livepreview</code>를 입력하세요.</p></div><div lang="en"><strong>Open the preview</strong><p>Use the monitor icon by your chat input or type <code>/livepreview</code> in a local chat.</p></div></li>
+<li><div lang="ko"><strong>프로젝트 폴더 연결</strong><p>신뢰하는 폴더만 선택하세요. 폴더를 연결하지 않고 내장 예제부터 체험할 수도 있어요.</p></div><div lang="en"><strong>Link a project folder</strong><p>Choose a trusted folder, or try the built-in demo without granting folder access.</p></div></li>
+</ol>
+<details id="help"><summary><span lang="ko">설치 버튼이 열리지 않나요?</span><span lang="en">Didn’t open in Hermes?</span></summary>
+<p lang="ko">헤르메스의 <b>Plugins → Install from Git</b>에 아래 주소를 붙여 넣으세요. Windows에서는 ZIP을 모두 풀고 <code>Install.cmd</code>를 실행한 뒤 Plugins에서 다시 검색해 켜도 돼요.</p>
+<p lang="en">Paste this address into <b>Plugins → Install from Git</b>. On Windows you can also extract the ZIP, run <code>Install.cmd</code>, rescan Plugins and enable Live Preview.</p>
+<code class="repo">https://github.com/angelowounds-oss/hermes-live-preview</code>
+</details>
+</section>
+<figure>
+<div class="screens"><img id="shot" src="demo.png" width="504" height="770" alt="산과 호수 예제를 실행한 프리뷰 패널"></div>
+<figcaption><div class="switch" role="group" aria-label="Preview screenshots">
+<button id="demo" aria-pressed="true"><span lang="ko">실행 화면</span><span lang="en">Preview</span></button>
+<button id="compare" aria-pressed="false"><span lang="ko">버전 비교</span><span lang="en">Compare</span></button>
+</div></figcaption>
+</figure>
+</main>
+<footer><span lang="ko">독립 개발 플러그인 · GitHub 직접 배포</span><span lang="en">Independent plugin · Distributed via GitHub</span><div><a id="guide" href="guide.html"><span lang="ko">설치 안내서</span><span lang="en">Setup guide</span></a>
+<a href="https://github.com/angelowounds-oss/hermes-live-preview#data--permissions"><span lang="ko">권한 안내</span><span lang="en">Permissions</span></a>
+<a href="https://github.com/angelowounds-oss/hermes-live-preview/releases/tag/v1.1.0"><span lang="ko">릴리스</span><span lang="en">Release</span></a></div></footer>
+</div></body></html>
